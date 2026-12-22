@@ -1,4 +1,6 @@
-﻿namespace advanced01
+﻿using System.Security.Cryptography.X509Certificates;
+
+namespace advanced01
 {
     internal class Program
     {
@@ -12,12 +14,27 @@
 
              #endregion*/
 
-            #region question3
+            /*#region question3
              /*
               * multi type parameters is sending more than one  type for class
               * act with different types
-              */
+            #endregion*/
+
+            #region question4
+            /*
+             * method handles different types with one implementation.
+             */
             #endregion
         }
+        #region question4
+        static void swap<T>(ref T a,ref T b)
+        {
+            T x = a;
+            a = b;
+            b = x;
+        }
+        #endregion
+
     }
+
 }
