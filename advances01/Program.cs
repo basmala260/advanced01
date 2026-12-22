@@ -57,9 +57,16 @@ namespace advanced01
              #endregion
             */
 
-            #region question10
+            /*
+             * #region question10
             /*
              * force implement interface only
+
+            #endregion
+            */
+            #region question11
+            /*
+             * requires to inherit from base class
              */
             #endregion
 
@@ -125,12 +132,21 @@ namespace advanced01
         }
         #endregion
         */
-        #region question10
+
+        /*
+         * #region question10
         public static void Swap<T>(ref T a, ref T b) where T : IComparable<T>
         {
             T temp = a;
             a = b;
             b = temp;
+        }
+        #endregion
+        */
+        #region question11
+        public static void PrintName<T>(T item) where T : Person
+        {
+            Console.WriteLine(item.Name);
         }
         #endregion
 
