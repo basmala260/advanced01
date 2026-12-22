@@ -2,7 +2,7 @@
 
 namespace advanced01
 {
-    internal class Program
+    internal class Program 
     {
         static void Main(string[] args)
         {
@@ -20,13 +20,15 @@ namespace advanced01
               * act with different types
             #endregion*/
 
-            #region question4
             /*
+             * #region question4
+             *
              * method handles different types with one implementation.
-             */
             #endregion
+            */
         }
-        #region question4
+        /*
+         * #region question4
         static void swap<T>(ref T a,ref T b)
         {
             T x = a;
@@ -34,7 +36,27 @@ namespace advanced01
             b = x;
         }
         #endregion
+        */
+
+        #region question5
+        static T FindMax<T>(T[] array) where T : IComparable<T>
+        {
+            T max = array[0];
+
+            foreach (T element in array)
+            {
+                if (element.CompareTo(max) > 0)
+                {
+                    max = element;
+                }
+            }
+            return max;
+        }
+        #endregion
 
     }
 
 }
+
+
+
