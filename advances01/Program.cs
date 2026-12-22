@@ -4,7 +4,13 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            #region question1
+              /*
+               * is a class accept different reference type 
+               * use it when different reference type share the same methods,properties instead of writing
+               * class for each type write one class for all
+               */
+            #endregion
         }
     }
 }
