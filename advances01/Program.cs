@@ -64,11 +64,22 @@ namespace advanced01
 
             #endregion
             */
+
+            /*
             #region question11
             /*
              * requires to inherit from base class
-             */
             #endregion
+            */
+
+            /*
+             * #region question12
+            /*
+             * applies more than one constraint on a type
+\
+            #endregion
+            */
+           
 
 
         }
@@ -143,12 +154,26 @@ namespace advanced01
         }
         #endregion
         */
+
+        /*
         #region question11
         public static void PrintName<T>(T item) where T : Person
         {
             Console.WriteLine(item.Name);
         }
         #endregion
+        */
+
+        /*
+        #region question12
+        public static void Swap<T>(ref T a, ref T b) where T : class,IComparable<T>
+        {
+            T temp = a;
+            a = b;
+            b = temp;
+        }
+        #endregion
+        */
 
     }
 
