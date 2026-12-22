@@ -43,9 +43,15 @@ namespace advanced01
             #endregion
             */
 
-            #region question8
+            /*
+             * #region question8
             /*
              * class prevent value type accept only reference type
+              #endregion
+             */
+            #region question9
+            /*
+             * force implement parameterless constructor
              */
             #endregion
 
@@ -92,12 +98,21 @@ namespace advanced01
          #endregion
         */
 
+        /*
         #region question8
         public static void Swap<T>(ref T a, ref T b) where T : class
         {
             T temp = a;
             a = b;
             b = temp;
+        }
+        #endregion
+        */
+
+        #region question9
+        public static T Get<T>() where T : new()
+        {
+            return new T();
         }
         #endregion
     }
