@@ -35,12 +35,22 @@ namespace advanced01
             #endregion region
             */
 
-            #region question7
             /*
+             * #region question7
+             *
              * struct prevent reference type accept only value type
+             * 
+            #endregion
+            */
+
+            #region question8
+            /*
+             * class prevent value type accept only reference type
              */
             #endregion
-    }
+
+
+        }
         /*
          * #region question4
         static void swap<T>(ref T a,ref T b)
@@ -70,9 +80,20 @@ namespace advanced01
         #endregion
         */
 
-        #region question7
-        //swap function accept struct only
-        public static void Swap<T>(ref T a, ref T b) where T : struct
+        /*
+          #region question7
+         //swap function accept struct only
+         public static void Swap<T>(ref T a, ref T b) where T : struct
+         {
+             T temp = a;
+             a = b;
+             b = temp;
+         }
+         #endregion
+        */
+
+        #region question8
+        public static void Swap<T>(ref T a, ref T b) where T : class
         {
             T temp = a;
             a = b;
