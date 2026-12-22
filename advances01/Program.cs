@@ -26,12 +26,21 @@ namespace advanced01
              * method handles different types with one implementation.
             #endregion
             */
-            #region question6
+
+            /*
+             * #region question6
             /*
              * generic interface allow implementing classes with different type
-             */
+
             #endregion region
-        }
+            */
+
+            #region question7
+            /*
+             * struct prevent reference type accept only value type
+             */
+            #endregion
+    }
         /*
          * #region question4
         static void swap<T>(ref T a,ref T b)
@@ -60,6 +69,16 @@ namespace advanced01
         }
         #endregion
         */
+
+        #region question7
+        //swap function accept struct only
+        public static void Swap<T>(ref T a, ref T b) where T : struct
+        {
+            T temp = a;
+            a = b;
+            b = temp;
+        }
+        #endregion
     }
 
 }
