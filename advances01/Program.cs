@@ -49,9 +49,17 @@ namespace advanced01
              * class prevent value type accept only reference type
               #endregion
              */
-            #region question9
             /*
-             * force implement parameterless constructor
+             #region question9
+             /*
+              * force implement parameterless constructor
+
+             #endregion
+            */
+
+            #region question10
+            /*
+             * force implement interface only
              */
             #endregion
 
@@ -109,12 +117,23 @@ namespace advanced01
         #endregion
         */
 
-        #region question9
+        /*
+         #region question9
         public static T Get<T>() where T : new()
         {
             return new T();
         }
         #endregion
+        */
+        #region question10
+        public static void Swap<T>(ref T a, ref T b) where T : IComparable<T>
+        {
+            T temp = a;
+            a = b;
+            b = temp;
+        }
+        #endregion
+
     }
 
 }
