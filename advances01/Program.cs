@@ -79,7 +79,11 @@ namespace advanced01
 \
             #endregion
             */
-           
+            #region question13
+            /*
+            * return default of type null for reference ttype,0 for value type
+            */
+            #endregion
 
 
         }
