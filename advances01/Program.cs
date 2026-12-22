@@ -26,6 +26,11 @@ namespace advanced01
              * method handles different types with one implementation.
             #endregion
             */
+            #region question6
+            /*
+             * generic interface allow implementing classes with different type
+             */
+            #endregion region
         }
         /*
          * #region question4
@@ -38,7 +43,8 @@ namespace advanced01
         #endregion
         */
 
-        #region question5
+        /*
+         * #region question5
         static T FindMax<T>(T[] array) where T : IComparable<T>
         {
             T max = array[0];
@@ -53,7 +59,7 @@ namespace advanced01
             return max;
         }
         #endregion
-
+        */
     }
 
 }
