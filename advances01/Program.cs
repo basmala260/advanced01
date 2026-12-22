@@ -79,11 +79,13 @@ namespace advanced01
 \
             #endregion
             */
+            /*
             #region question13
             /*
             * return default of type null for reference ttype,0 for value type
-            */
+
             #endregion
+            */
 
 
         }
@@ -178,6 +180,15 @@ namespace advanced01
         }
         #endregion
         */
+        #region question14
+        public static T SafeList<T>(List<T> list, int index)
+        {
+            if (list == null || index < 0 || index >= list.Count)
+                return default;
+
+            return list[index];
+        }
+        #endregion
 
     }
 
